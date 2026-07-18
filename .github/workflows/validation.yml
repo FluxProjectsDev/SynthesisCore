@@ -2,7 +2,7 @@ name: Validation
 
 # Pull-request and push validation for SynthesisCore.
 #
-# This workflow runs on EVERY pull request and on pushes to master, and it needs
+# This workflow runs on EVERY pull request and on pushes to main, and it needs
 # NO secrets: no signing keystore, no Telegram token, no PAT. It proves the code
 # compiles, the host telemetry tests pass, lint is clean, and an (unsigned)
 # release APK assembles. Signing and publication live in a separate, protected
@@ -16,9 +16,9 @@ name: Validation
 
 on:
   pull_request:
-    branches: [ "master" ]
+    branches: [ "main" ]
   push:
-    branches: [ "master" ]
+    branches: [ "main" ]
   workflow_dispatch:
 
 # Least privilege: validation only reads the repository.
