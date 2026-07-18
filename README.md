@@ -13,14 +13,14 @@
   <img src="https://img.shields.io/badge/Android-API%2028%2B-3DDC84?logo=android&logoColor=white"/>
   <img src="https://img.shields.io/badge/Kotlin-2.x-7F52FF?logo=kotlin&logoColor=white"/>
   <img src="https://img.shields.io/badge/License-Apache%202.0-blue"/>
-  <img src="https://img.shields.io/badge/Used%20By-Flux%20Tweaks-6C63FF"/>
+  <img src="https://img.shields.io/badge/Used%20By-Flux-6C63FF"/>
 </p>
 
 ---
 
 ## What is SynthesisCore?
 
-SynthesisCore is a lightweight background daemon that monitors critical Android system state in real-time and exposes it as a simple plain-text file. It is designed to be polled or watched via `inotify` by other native daemons — most notably [Flux Tweaks](https://github.com/febricahyaa/Flux).
+SynthesisCore is a lightweight background daemon that monitors critical Android system state in real-time and exposes it as a simple plain-text file. It is designed to be polled or watched via `inotify` by other native daemons — most notably [Flux](https://github.com/FluxProjectsDev/Flux).
 
 It runs as a standalone process using `app_process`, which gives it access to the full Android Java framework stack (including hidden/internal APIs) without needing to be installed as a regular app.
 
